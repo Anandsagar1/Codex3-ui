@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment - Costco Food Court</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <div class="nav-bar">
+      <div class="brand" aria-label="Costco Food Court logo">Costco Food Court</div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="orderSummary.html">Order</a>
+        <a href="paymentPage.html" aria-current="page">Payment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container hero">
+      <div class="copy">
+        <div class="badge">Payment</div>
+        <h1>Complete your order</h1>
+        <p>Secure checkout with clear totals and guidance for swipe, tap, or insert.</p>
+        <div class="hero-actions">
+          <a class="btn btn-secondary" href="orderSummary.html">Back to order</a>
+        </div>
+      </div>
+      <div class="visual">
+        <img src="assets/img/placeholder.svg" alt="Payment terminal illustration">
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 style="margin-bottom: var(--space-2);">Total due</h2>
+      <div class="order-totals" aria-label="Payment total">
+        <div class="total">$13.05</div>
+        <div class="hint">Tax included. Please review before submitting payment.</div>
+      </div>
+    </section>
+
+    <section class="section container two-col">
+      <div>
+        <form aria-labelledby="payment-form-title">
+          <h2 id="payment-form-title" style="margin: 0;">Payment details</h2>
+          <label for="card-name">Name on card <span aria-hidden="true">*</span>
+            <input id="card-name" name="card-name" type="text" required aria-required="true">
+          </label>
+          <label for="card-number">Card number <span aria-hidden="true">*</span>
+            <input id="card-number" name="card-number" type="text" inputmode="numeric" required aria-required="true" aria-describedby="card-hint">
+            <span class="hint" id="card-hint">We accept Visa, Mastercard, and Amex.</span>
+          </label>
+          <div class="two-col">
+            <label for="expiry">Expiry <span aria-hidden="true">*</span>
+              <input id="expiry" name="expiry" type="text" placeholder="MM/YY" required aria-required="true">
+            </label>
+            <label for="cvc">CVC <span aria-hidden="true">*</span>
+              <input id="cvc" name="cvc" type="text" inputmode="numeric" required aria-required="true">
+            </label>
+          </div>
+          <label for="zip">ZIP / Postal code
+            <input id="zip" name="zip" type="text" inputmode="numeric">
+          </label>
+          <button class="btn btn-primary" type="submit">Complete payment</button>
+        </form>
+      </div>
+      <div class="card" id="contact">
+        <h2>Contact</h2>
+        <p>Questions about your order? Reach out anytime.</p>
+        <div class="icon-row">
+          <strong>Email:</strong> <a href="mailto:info@costcofoodcourt.example">info@costcofoodcourt.example</a>
+        </div>
+        <div class="icon-row">
+          <strong>Location:</strong> <span>450 Costco Way, Anywhere, USA</span>
+        </div>
+        <div class="icon-row">
+          <strong>Social:</strong>
+          <div class="socials">
+            <a href="https://www.linkedin.com" aria-label="LinkedIn profile">LinkedIn</a>
+            <a href="https://www.instagram.com" aria-label="Instagram profile">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>© 2025 Costco Food Court</div>
+      <div class="socials">
+        <a href="mailto:info@costcofoodcourt.example">Email</a>
+        <a href="https://www.linkedin.com" aria-label="LinkedIn profile">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

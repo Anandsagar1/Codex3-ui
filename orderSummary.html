@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Summary - Costco Food Court</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <div class="nav-bar">
+      <div class="brand" aria-label="Costco Food Court logo">Costco Food Court</div>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="orderSummary.html" aria-current="page">Order</a>
+        <a href="paymentPage.html">Payment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container hero">
+      <div class="copy">
+        <div class="badge">Order Summary</div>
+        <h1>Review your vegetarian favorites</h1>
+        <p>Confirm your picks, adjust quantities, and keep the total in sight before you checkout.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="paymentPage.html">Proceed to payment</a>
+          <a class="btn btn-secondary" href="index.html">Add more items</a>
+        </div>
+      </div>
+      <div class="visual">
+        <img src="assets/img/img02.jpg" alt="Vegetarian pizza slice">
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 style="margin-bottom: var(--space-2);">Items selected</h2>
+      <div class="summary">
+        <div class="summary-item">
+          <div><strong>1x</strong> Plant-Based Burger Combo</div>
+          <div class="icon-row">
+            <span class="price">$6.99</span>
+            <button class="btn btn-ghost" type="button">Remove</button>
+          </div>
+        </div>
+        <div class="summary-item">
+          <div><strong>1x</strong> Vegetarian Pizza Slice</div>
+          <div class="icon-row">
+            <span class="price">$1.99</span>
+            <button class="btn btn-ghost" type="button">Remove</button>
+          </div>
+        </div>
+        <div class="summary-item">
+          <div><strong>1x</strong> Berry Smoothie (20 oz)</div>
+          <div class="icon-row">
+            <span class="price">$2.99</span>
+            <button class="btn btn-ghost" type="button">Remove</button>
+          </div>
+        </div>
+      </div>
+      <div class="order-totals" aria-label="Order totals">
+        <div>Subtotal: <strong>$11.97</strong></div>
+        <div>Tax: <strong>$1.08</strong></div>
+        <div class="total">Total: $13.05</div>
+      </div>
+      <div class="hero-actions" style="margin-top: var(--space-2);">
+        <a class="btn btn-primary" href="paymentPage.html">Proceed to payment</a>
+        <a class="btn btn-ghost" href="index.html">Add more items</a>
+      </div>
+    </section>
+
+    <section class="section container two-col">
+      <div class="card">
+        <h2>My Story</h2>
+        <p>We wanted veggie options that feel substantial and satisfying. These picks focus on hearty textures, balanced flavors, and pricing that stays friendly.</p>
+      </div>
+      <div class="card">
+        <h2>Mission</h2>
+        <p>Fast, clear, and accessible ordering for everyone. We highlight ingredients, keep totals transparent, and make sure every screen is friendly to touch and keyboard.</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 style="margin-bottom: var(--space-2);">Skills & Tools</h2>
+      <ul class="pill-list" aria-label="Skills and tools">
+        <li>Accessible UI</li>
+        <li>Responsive Grid</li>
+        <li>WCAG Contrast</li>
+        <li>Touch Targets</li>
+        <li>Order Transparency</li>
+        <li>Fast Checkout</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>© 2024 Costco Food Court</div>
+      <div class="socials">
+        <a href="mailto:info@costcofoodcourt.example">Email</a>
+        <a href="https://www.linkedin.com" aria-label="LinkedIn profile">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
